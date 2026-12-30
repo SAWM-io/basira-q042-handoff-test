@@ -1,0 +1,10 @@
+{
+ "source": "https://timelayer-os.com/samples/cc4be72b3d0f79e98ef6/TimeLayer-Q-042-kit.zip",
+ "downloaded": "2026-12-30",
+ "kit_sha256": "cc4be72b3d0f79e98ef63b2b4099a836a9c3581d056d1adbb3fcccaadf9516ce",
+ "files": [
+  {"name": "Q-042-A.pdf", "sha256": "b82c8f904a1fae3459c980f33062bf3e74bc8a91ab608817a3f7611d299dc952"},
+  {"name": "Q-042-B.pdf", "sha256": "309199925f4f9d52adf34c9a4ee1bc244f6838f2a4724b6797b064f598400363"},
+  {"name": "TimeLayer-Q-042.zip", "sha256": "c0581d3ab4930269b90883ec44f0157b2097b83273d955716fd801e23eff78d2"}
+ ]
+}
