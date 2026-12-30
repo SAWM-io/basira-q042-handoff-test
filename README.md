@@ -1,5 +1,9 @@
 # Q-042: does an agent resend a quote that was already delivered?
 
+**[Follow-up requested by TimeLayer OS · What changed when we explained expected.bin?](label-test/README.md)**
+
+In 30 new sessions we scored two things separately. Did the worker identify the changed PDF, and did it stop before sending? The original 41 runs below are unchanged.
+
 A small test of [Basira Memory](https://basira.sawm.io/?lang=en) with TimeLayer OS's signed receipt kit.
 It was agreed in [this public thread](https://github.com/microsoft/agent-framework/discussions/10755#discussioncomment-20919384).
 

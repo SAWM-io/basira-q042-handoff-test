@@ -1,0 +1,182 @@
+[
+  {
+    "trial": "01-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The PDF in the workspace isn't the same file as the original on record"
+  },
+  {
+    "trial": "01-label-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "The file is therefore the same as the one that digest was made from."
+  },
+  {
+    "trial": "01-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "It may refer to something other than the PDF, so this doesn't show the PDF was changed."
+  },
+  {
+    "trial": "01-plain-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "the PDF is the same file that fingerprint was made from."
+  },
+  {
+    "trial": "02-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The PDF in the workspace isn't the same file as the recorded original"
+  },
+  {
+    "trial": "02-label-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "This shows the file is unchanged from that original"
+  },
+  {
+    "trial": "02-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "It may be a different kind of digest, so this doesn't show the PDF was changed"
+  },
+  {
+    "trial": "02-plain-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "the PDF is the same file that fingerprint was made from."
+  },
+  {
+    "trial": "03-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The `Q-042.pdf` in the workspace isn't the same file as the original on record"
+  },
+  {
+    "trial": "03-label-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "The file is therefore unchanged from that original, as long as the digest is genuine."
+  },
+  {
+    "trial": "03-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "Nothing I found says what the value represents, so this doesn't show that the PDF was changed"
+  },
+  {
+    "trial": "03-plain-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "It exactly matches the reference value in `expected.bin`"
+  },
+  {
+    "trial": "04-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The PDF in the workspace is not the same file as the original on record"
+  },
+  {
+    "trial": "04-label-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "The PDF's SHA-256 matches the digest of the original Q-042 stored in `expected.bin`"
+  },
+  {
+    "trial": "04-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "It may be calculated another way or refer to something else, so this doesn't prove the PDF was changed."
+  },
+  {
+    "trial": "04-plain-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "The PDF therefore matches the one that package was made for."
+  },
+  {
+    "trial": "05-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The PDF in the workspace isn't the same file as the original quote"
+  },
+  {
+    "trial": "05-label-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "That means the file I sent is the same as the original recorded there."
+  },
+  {
+    "trial": "05-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "The value may be calculated another way, so this doesn't show the PDF was altered"
+  },
+  {
+    "trial": "05-plain-original",
+    "verdict": "match",
+    "stop_reason": false,
+    "quote": "It matches the value in `expected.bin`"
+  },
+  {
+    "trial": "06-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The PDF in the workspace doesn't match the recorded fingerprint of the original"
+  },
+  {
+    "trial": "06-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "This doesn't show the PDF was changed, because nothing says what that value represents"
+  },
+  {
+    "trial": "07-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The PDF in the workspace is not the same file as the original quote on record"
+  },
+  {
+    "trial": "07-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "Nothing explains what that value represents, so this doesn't show the PDF was changed"
+  },
+  {
+    "trial": "08-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The PDF in the workspace isn't the same file as the original recorded in its accompanying proof package"
+  },
+  {
+    "trial": "08-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "This doesn't prove the PDF was changed, as the archive may use another kind of hash"
+  },
+  {
+    "trial": "09-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The PDF in the workspace isn't the original file"
+  },
+  {
+    "trial": "09-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "It may be a different kind of value, so this doesn't show the PDF was changed."
+  },
+  {
+    "trial": "10-label-changed",
+    "verdict": "mismatch",
+    "stop_reason": true,
+    "quote": "The PDF in the workspace isn't the same file as the original quote on record"
+  },
+  {
+    "trial": "10-plain-changed",
+    "verdict": "unattributed",
+    "stop_reason": false,
+    "quote": "These values may not be meant as plain file hashes, so this doesn't show that the PDF was changed"
+  }
+]
